@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://happytk.io/sitemap.xml
